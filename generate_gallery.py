@@ -103,6 +103,11 @@ LIVE_MODEL_REFS = {
   'asmagiclaw': 'ASimpleMagic/mujoco_menagerie/main',
   'asroballet': 'ASimpleMagic/mujoco_menagerie/main',
   'asoverdog': 'ASimpleMagic/mujoco_menagerie/main',
+  'limx_luna': 'ASimpleMagic/mujoco_menagerie/main',
+  'limx_oli': 'ASimpleMagic/mujoco_menagerie/main',
+  'limx_tron1': 'ASimpleMagic/mujoco_menagerie/main',
+  'limx_tron2_dach': 'ASimpleMagic/mujoco_menagerie/main',
+  'limx_tron2_dasf': 'ASimpleMagic/mujoco_menagerie/main',
 }
 
 # Count independent coordinates for closed-chain mechanisms.
@@ -112,6 +117,9 @@ DOF_OVERRIDES = {
   'asoverdog/asoverdog_bennett': 12,
   'asoverdog/asoverdog_planar': 12,
   'asoverdog/asoverdog_spherical': 12,
+  'limx_luna/luna': 27,
+  'limx_oli/oli': 31,
+  'limx_tron2_dach/tron2_dach_grasper': 18,
 }
 
 GALLERY_NAMES = {
@@ -130,6 +138,7 @@ STUDIO_SAMPLES = {
   'asoverdog/asoverdog_planar': 'asoverdog-planar',
   'asoverdog/asoverdog_spherical': 'asoverdog-spherical',
 }
+
 
 def live_url(xml_path):
   maker = xml_path.split('/', 1)[0]

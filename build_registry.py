@@ -39,7 +39,13 @@ from mujoco_menagerie._registry import SCHEMA  # noqa: E402
 
 SKIP = {'assets', 'test', 'python'}
 DEFAULT_OUTPUT = ROOT / 'python/src/mujoco_menagerie/registry.json'
-KEEP = ('README.md', 'LICENSE', 'CHANGELOG.md')
+KEEP = (
+  'README.md',
+  'LICENSE',
+  'NOTICE',
+  'THIRD_PARTY_NOTICES.md',
+  'CHANGELOG.md',
+)
 
 
 def compile_error(xml: pathlib.Path) -> str | None:

@@ -21,6 +21,10 @@
 [MuJoCo](https://github.com/google-deepmind/mujoco) physics engine, curated by
 Google DeepMind.
 
+The ASimpleMagic fork also hosts the LimX Oli, Luna, TRON 1A, and TRON 2B
+models. Their entries below open in MuJoCo Live. ASimpleMagic Docs provides
+Studio downloads and a guide to the fork. [MuJoCo Menagerie in ASimpleMagic Docs](https://docs.asimplemagic.com/asmenagerie/reference/mujoco-menagerie)
+
 A physics simulator is only as good as the model it is simulating, and in a
 powerful simulator like MuJoCo with many modeling options, it is easy to create
 "bad" models which do not behave as expected. The goal of this collection is to
@@ -204,6 +208,9 @@ full breakdown.
 | <a href='https://live.mujoco.org/?model=github:google-deepmind/mujoco_menagerie/main/fourier_n1/scene.xml' title='Open live preview for Fourier N1'><img src='assets/fourier_n1-n1.png' width=120></a> | Fourier N1 | 23 | [Apache-2.0](fourier_n1/LICENSE) |
 | <a href='https://live.mujoco.org/?model=github:google-deepmind/mujoco_menagerie/main/toddlerbot_2xm/scene.xml' title='Open live preview for ToddlerBot 2XM'><img src='assets/toddlerbot_2xm-toddlerbot_2xm.png' width=120></a> | ToddlerBot 2XM | 44 | [MIT](toddlerbot_2xm/LICENSE) |
 | <a href='https://live.mujoco.org/?model=github:ASimpleMagic/mujoco_menagerie/main/asroballet/scene.xml' title='Open live preview for asRoBallet'><img src='assets/asroballet-asRoBallet_floating_ball.png' width=120></a><br><a href='https://asimplemagic.com/?sample=asroballet' title='Open asRoBallet in Studio'>Open&nbsp;in&nbsp;Studio</a> | asRoBallet | 49 | [MIT](asroballet/LICENSE) |
+| <a href='https://live.mujoco.org/?model=github:ASimpleMagic/mujoco_menagerie/main/limx_luna/scene.xml' title='Open live preview for LimX Luna'><img src='assets/limx_luna-luna.png' width=120></a> | LimX Luna | 27 | [Apache-2.0](limx_luna/LICENSE) |
+| <a href='https://live.mujoco.org/?model=github:ASimpleMagic/mujoco_menagerie/main/limx_oli/scene.xml' title='Open live preview for LimX Oli'><img src='assets/limx_oli-oli.png' width=120></a> | LimX Oli | 31 | [Apache-2.0](limx_oli/LICENSE) |
+| <a href='https://live.mujoco.org/?model=github:ASimpleMagic/mujoco_menagerie/main/limx_tron2_dasf/scene.xml' title='Open live preview for LimX TRON 2B DASF'><img src='assets/limx_tron2_dasf-tron2_dasf.png' width=120></a> | LimX TRON 2B DASF | 26 | [Apache-2.0](limx_tron2_dasf/LICENSE) |
 
 **Quadrupeds.**
 
@@ -226,6 +233,9 @@ full breakdown.
 | Preview | Name | DoFs | License |
 |:---:|---|---|---|
 | <a href='https://live.mujoco.org/?model=github:google-deepmind/mujoco_menagerie/main/agility_cassie/scene.xml' title='Open live preview for Agility Cassie'><img src='assets/agility_cassie-cassie.png' width=120></a> | Agility Cassie | 28 | [MIT](agility_cassie/LICENSE) |
+| <a href='https://live.mujoco.org/?model=github:ASimpleMagic/mujoco_menagerie/main/limx_tron1/scene.xml' title='Open live preview for LimX TRON 1A Point Foot'><img src='assets/limx_tron1-tron1_point.png' width=120></a> | LimX TRON 1A Point Foot | 6 | [Apache-2.0](limx_tron1/LICENSE) |
+| <a href='https://live.mujoco.org/?model=github:ASimpleMagic/mujoco_menagerie/main/limx_tron1/scene_sole.xml' title='Open live preview for LimX TRON 1A Sole Foot'><img src='assets/limx_tron1-tron1_sole.png' width=120></a> | LimX TRON 1A Sole Foot | 8 | [Apache-2.0](limx_tron1/LICENSE) |
+| <a href='https://live.mujoco.org/?model=github:ASimpleMagic/mujoco_menagerie/main/limx_tron1/scene_wheel.xml' title='Open live preview for LimX TRON 1A Wheel Foot'><img src='assets/limx_tron1-tron1_wheel.png' width=120></a> | LimX TRON 1A Wheel Foot | 8 | [Apache-2.0](limx_tron1/LICENSE) |
 
 **Biomechanical.**
 
@@ -240,6 +250,8 @@ full breakdown.
 | Preview | Name | DoFs | License |
 |:---:|---|---|---|
 | <a href='https://live.mujoco.org/?model=github:google-deepmind/mujoco_menagerie/main/aloha/scene.xml' title='Open live preview for ALOHA'><img src='assets/aloha-aloha.png' width=120></a> | ALOHA | 16 | [BSD-3-Clause](aloha/LICENSE) |
+| <a href='https://live.mujoco.org/?model=github:ASimpleMagic/mujoco_menagerie/main/limx_tron2_dach/scene.xml' title='Open live preview for LimX TRON 2B DACH'><img src='assets/limx_tron2_dach-tron2_dach.png' width=120></a> | LimX TRON 2B DACH | 16 | [Apache-2.0](limx_tron2_dach/LICENSE) |
+| <a href='https://live.mujoco.org/?model=github:ASimpleMagic/mujoco_menagerie/main/limx_tron2_dach/scene_grasper.xml' title='Open live preview for LimX TRON 2B Dual Arm with Grippers'><img src='assets/limx_tron2_dach-tron2_dach_grasper.png' width=120></a> | LimX TRON 2B Dual Arm with Grippers | 18 | [Apache-2.0](limx_tron2_dach/LICENSE) |
 
 **Mobile Manipulators.**
 
