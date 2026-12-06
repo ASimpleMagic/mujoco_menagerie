@@ -108,6 +108,7 @@ LIVE_MODEL_REFS = {
   'limx_tron1': 'ASimpleMagic/mujoco_menagerie/main',
   'limx_tron2_dach': 'ASimpleMagic/mujoco_menagerie/main',
   'limx_tron2_dasf': 'ASimpleMagic/mujoco_menagerie/main',
+  'limx_tron2_wf': 'ASimpleMagic/mujoco_menagerie/main',
 }
 
 # Count independent coordinates for closed-chain mechanisms.

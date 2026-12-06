@@ -129,6 +129,7 @@ MODEL_MAP = {
   'limx_tron2_dach/tron2_dach': ModelType.DUAL_ARM,
   'limx_tron2_dach/tron2_dach_grasper': ModelType.DUAL_ARM,
   'limx_tron2_dasf/tron2_dasf': ModelType.HUMANOID,
+  'limx_tron2_wf/tron2_wf': ModelType.BIPED,
   'agilex_piper/piper': ModelType.ARM,
   'toddlerbot_2xc/toddlerbot_2xc': ModelType.HUMANOID,
   'flexiv_rizon4/flexiv_rizon4': ModelType.ARM,

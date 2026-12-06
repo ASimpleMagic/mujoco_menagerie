@@ -236,6 +236,7 @@ full breakdown.
 | <a href='https://live.mujoco.org/?model=github:ASimpleMagic/mujoco_menagerie/main/limx_tron1/scene.xml' title='Open live preview for LimX TRON 1A Point Foot'><img src='assets/limx_tron1-tron1_point.png' width=120></a> | LimX TRON 1A Point Foot | 6 | [Apache-2.0](limx_tron1/LICENSE) |
 | <a href='https://live.mujoco.org/?model=github:ASimpleMagic/mujoco_menagerie/main/limx_tron1/scene_sole.xml' title='Open live preview for LimX TRON 1A Sole Foot'><img src='assets/limx_tron1-tron1_sole.png' width=120></a> | LimX TRON 1A Sole Foot | 8 | [Apache-2.0](limx_tron1/LICENSE) |
 | <a href='https://live.mujoco.org/?model=github:ASimpleMagic/mujoco_menagerie/main/limx_tron1/scene_wheel.xml' title='Open live preview for LimX TRON 1A Wheel Foot'><img src='assets/limx_tron1-tron1_wheel.png' width=120></a> | LimX TRON 1A Wheel Foot | 8 | [Apache-2.0](limx_tron1/LICENSE) |
+| <a href='https://live.mujoco.org/?model=github:ASimpleMagic/mujoco_menagerie/main/limx_tron2_wf/scene.xml' title='Open live preview for LimX TRON 2B Wheel Foot'><img src='assets/limx_tron2_wf-tron2_wf.png' width=120></a> | LimX TRON 2B Wheel Foot | 10 | [Apache-2.0](limx_tron2_wf/LICENSE) |
 
 **Biomechanical.**
 
