@@ -14,7 +14,6 @@ concurrency: release
 
 jobs:
   release:
-    # Fork models are distributed through ASimpleMagic Docs and Studio.
     # Only the upstream repository publishes the upstream PyPI package.
     if: github.repository == 'google-deepmind/mujoco_menagerie'
     runs-on: ubuntu-latest

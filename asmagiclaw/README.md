@@ -14,16 +14,12 @@ shoe, phone holder, and rear camera.
 
 ## First-person view
 
-The [Handheld link](https://asimplemagic.com/?sample=asmagiclaw-handheld) opens
-`scene_handheld_umi.xml` directly. Under **Rendering → Camera**, choose
-`gripper_iphone_12_pro_rear`. In the [Gripper workbench](https://asimplemagic.com/?sample=asmagiclaw)
-and the fixed handheld scene, choose `iphone_12_pro_rear`. Choose **Free: tumble**
-to return to orbit. With the viewport focused, `]` cycles through the camera
-options. The camera is fixed to the published rear lens frame and faces the
-fingers in landscape orientation.
+Load [scene_handheld_umi.xml](scene_handheld_umi.xml) in MuJoCo 4 and select
+the `gripper_iphone_12_pro_rear` camera. The flange-mounted and fixed handheld
+scenes use `iphone_12_pro_rear`. The camera is fixed to the published rear
+lens frame and faces the fingers in landscape orientation.
 
-In the UMI-style workbench, press **Run** and open **Inspector → Controls**.
-Use `handheld_x`, `handheld_y`, and `handheld_z`
+In the UMI-style workbench, use `handheld_x`, `handheld_y`, and `handheld_z`
 for translation, and `handheld_roll`, `handheld_pitch`, and `handheld_yaw`
 for rotation. Use `gripper_claw_beam` to move the fingers. Like the Menagerie
 UMI scene, the gripper and its camera move together through six pose axes.

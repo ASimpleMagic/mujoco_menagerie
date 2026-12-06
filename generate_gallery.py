@@ -100,6 +100,7 @@ KEEP_LIGHT = ['go1', 'a1', 'op3', 'aloha', 'left_hand', 'stretch', 'piper']
 LIVE_REPO = 'google-deepmind/mujoco_menagerie'
 LIVE_REF = 'main'
 LIVE_MODEL_REFS = {
+  'asmagicbrain_platform': 'ASimpleMagic/mujoco_menagerie/main',
   'asmagiclaw': 'ASimpleMagic/mujoco_menagerie/main',
   'asroballet': 'ASimpleMagic/mujoco_menagerie/main',
   'asoverdog': 'ASimpleMagic/mujoco_menagerie/main',
@@ -108,6 +109,7 @@ LIVE_MODEL_REFS = {
   'limx_tron1': 'ASimpleMagic/mujoco_menagerie/main',
   'limx_tron2_dach': 'ASimpleMagic/mujoco_menagerie/main',
   'limx_tron2_dasf': 'ASimpleMagic/mujoco_menagerie/main',
+  'limx_tron2_wf': 'ASimpleMagic/mujoco_menagerie/main',
 }
 
 # Count independent coordinates for closed-chain mechanisms.
@@ -128,15 +130,6 @@ GALLERY_NAMES = {
   'asoverdog/asoverdog_bennett': 'asOverDog Bennett',
   'asoverdog/asoverdog_planar': 'asOverDog Planar',
   'asoverdog/asoverdog_spherical': 'asOverDog Spherical',
-}
-
-STUDIO_SAMPLES = {
-  'asmagiclaw/asmagiclaw': 'asmagiclaw',
-  'asmagiclaw/asmagiclaw_handheld': 'asmagiclaw-handheld',
-  'asroballet/asRoBallet_floating_ball': 'asroballet',
-  'asoverdog/asoverdog_bennett': 'asoverdog-bennett',
-  'asoverdog/asoverdog_planar': 'asoverdog-planar',
-  'asoverdog/asoverdog_spherical': 'asoverdog-spherical',
 }
 
 
@@ -306,19 +299,12 @@ def _row(robot, png_path, xml_path, nu):
     if pathlib.Path(license_path).exists()
     else 'Unknown'
   )
-  previews = []
+  preview = ''
   if png_path is not None:
-    previews.append(
+    preview = (
       f"<a href='{live_url(xml_path)}' title='Open live preview for {name}'>"
       f"<img src='{png_path}' width={THUMB_WIDTH}></a>"
     )
-  studio_sample = STUDIO_SAMPLES.get(robot)
-  if studio_sample:
-    previews.append(
-      f"<a href='https://asimplemagic.com/?sample={studio_sample}'"
-      f" title='Open {name} in Studio'>Open&nbsp;in&nbsp;Studio</a>"
-    )
-  preview = '<br>'.join(previews)
   dof = str(nu) if nu is not None else '—'
   return f'| {preview} | {name} | {dof} | [{license_name}]({license_path}) |'
 
@@ -395,6 +381,9 @@ def main(argv):
       if robot_maker == 'aloha':
         spec.body('right/base_link').pos[0] = 0.3
         spec.body('left/base_link').pos[0] = -0.3
+
+      if robot == 'asmagicbrain_platform/platform':
+        spec.delete(spec.geom('floor'))
 
       if robot in CAMERA_MAP:
         camera_kwargs = dict(CAMERA_MAP[robot])

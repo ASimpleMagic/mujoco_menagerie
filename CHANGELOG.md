@@ -2,6 +2,12 @@
 
 All notable changes to this repository will be documented here.
 
+## [2026-12-06]
+
+- Removed ASimpleMagic Studio shortcuts and project ZIPs from the fork. Model
+  entries retain their MJCF scenes and existing MuJoCo Live previews.
+- Registered asMagicBrain Platform as a native MuJoCo model.
+
 ## [2026-09-12]
 
 - Corrected the list of models whose `assets()` raises in `python/DOC.md`: `pal_talos` collides on `base_link.stl`, `sharpa_wave` does not collide on any entry point. Added a test that derives the list from the checkout.
