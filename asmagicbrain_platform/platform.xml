@@ -1,4 +1,4 @@
-<mujocoinclude>
+<mujoco model="asMagicBrain Platform">
   <custom>
     <numeric name="filament.clear_color" data="0.48 0.55 0.63 1"/>
   </custom>
@@ -81,4 +81,4 @@
       <site name="arm_base_reference" pos="0 -0.17 0.012" size="0.004" rgba="0.21 0.66 0.74 0.85" group="4"/>
     </body>
   </worldbody>
-</mujocoinclude>
+</mujoco>

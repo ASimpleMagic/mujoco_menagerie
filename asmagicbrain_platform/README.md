@@ -8,21 +8,19 @@ viewer. Fixtures, perforations and laptop details are simplified for simulation.
 
 ## Configurations
 
-| Configuration | MJCF entry | Joints / controls | Studio |
-| --- | --- | ---: | --- |
-| Platform | [scene.xml](scene.xml) | 0 / 0 | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-platform) |
-| Platform + reBot Arm | [scene_rebot.xml](scene_rebot.xml) | 8 / 7 | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-rebot) |
-| Standalone LEAP Hand | [scene_leap.xml](scene_leap.xml) | 16 / 16 | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-leap) |
-| reBot Arm + wrist-mounted LEAP Hand | [scene_rebot_leap.xml](scene_rebot_leap.xml) | 22 / 22 | [Open in Studio](https://asimplemagic.com/?sample=asmagicbrain-rebot-leap) |
+| Configuration | MJCF entry | Joints / controls |
+| --- | --- | ---: |
+| Platform | [scene.xml](scene.xml) | 0 / 0 |
+| Platform + reBot Arm | [scene_rebot.xml](scene_rebot.xml) | 8 / 7 |
+| Standalone LEAP Hand | [scene_leap.xml](scene_leap.xml) | 16 / 16 |
+| reBot Arm + wrist-mounted LEAP Hand | [scene_rebot_leap.xml](scene_rebot_leap.xml) | 22 / 22 |
 
-Studio opens each scene paused in the main editor. The arm starts at the
-course viewer's home pose. Its parallel gripper has two coupled slides and one
+Load the desired MJCF scene in MuJoCo 4. The arm starts at the course
+viewer's home pose. Its parallel gripper has two coupled slides and one
 control. The mounted right LEAP Hand replaces the parallel gripper and uses
 the viewer's thumb-up wrist adapter. Arm joint controls 2, 3 and 4 are radian
 offsets from home. The controls for the LEAP fingers are absolute joint angles.
-Select **Run** in the simulator and expand **Inspector → Controls** to
-explore the joints. **Reset** returns to home. The fixtures and motion are
-for simulation.
+The fixtures and motion are for simulation.
 
 ## Source and license
 

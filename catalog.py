@@ -116,6 +116,7 @@ MODEL_MAP = {
   'asoverdog/asoverdog_spherical': ModelType.QUADRUPED,
   'asmagiclaw/asmagiclaw': ModelType.END_EFFECTOR,
   'asmagiclaw/asmagiclaw_handheld': ModelType.END_EFFECTOR,
+  'asmagicbrain_platform/platform': ModelType.MISC,
   'shadow_dexee/shadow_dexee': ModelType.END_EFFECTOR,
   'pal_talos/talos': ModelType.HUMANOID,
   'leap_hand/left_hand': ModelType.END_EFFECTOR,
